@@ -1,0 +1,4 @@
+cost_report.csv
+.env
+__pycache__/
+*.pyc
